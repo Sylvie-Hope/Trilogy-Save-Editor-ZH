@@ -49,7 +49,10 @@ try {
     }
     $env:Path=(Split-Path $gh)+";"+$env:Path
     $helper='credential.helper=!gh.exe auth git-credential'
-    Run git @('-c','credential.helper=','-c',$helper,'push',"$url.git","$($ref):refs/heads/main")
+    Run git @('-c','credential.helper=','-c',$helper,'-c','http.version=HTTP/1.1','-c','http.postBuffer=33554432','push',"$url.git","$($ref):refs/heads/main")
+    $localCommit=Run git @('rev-parse',$ref)
+    $remoteCommit=Run $gh @('api',"repos/$repo/git/ref/heads/main",'--jq','.object.sha')
+    if ($localCommit -ne $remoteCommit) { throw '远端提交尚未与本地一致，请稍后重试。' }
     Write-Host "上传成功 $url" -ForegroundColor Green
 } finally {
     Remove-Item -LiteralPath $env:GIT_INDEX_FILE -Force -ErrorAction SilentlyContinue
