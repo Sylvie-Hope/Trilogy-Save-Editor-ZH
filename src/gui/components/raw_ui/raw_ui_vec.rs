@@ -87,7 +87,7 @@ where
     }
 
     fn view(&self, ctx: &Context<Self>) -> Html {
-        let chevron = if self.opened { "table-chevron-down" } else { "table-chevron-right" };
+        let chevron = if self.opened { crate::gui::i18n::tr("table-chevron-down") } else { crate::gui::i18n::tr("table-chevron-right") };
 
         let content = self
             .opened
@@ -126,7 +126,7 @@ where
                                 ]}
                                 onclick={ctx.link().callback(move |_| Msg::Remove(idx))}
                             >
-                                {"remove"}
+                                { crate::gui::i18n::tr("remove") }
                             </a>
                         </div>
                     });
@@ -139,13 +139,13 @@ where
                     }
                 });
 
-                let empty = (!is_editable && vec.is_empty()).then(|| html!{ "<empty>" }).into_iter();
+                let empty = (!is_editable && vec.is_empty()).then(|| html!{ crate::gui::i18n::tr("<empty>") }).into_iter();
 
                 let add = is_editable.then(|| html!{
                     <button class="rounded-none hover:bg-theme-hover active:bg-theme-active bg-theme-bg px-1"
                         onclick={ctx.link().callback(|_| Msg::Add)}
                     >
-                        {"add"}
+                        { crate::gui::i18n::tr("add") }
                     </button>
                 }).into_iter();
 
@@ -175,7 +175,7 @@ where
                         ]}
                         onclick={ctx.link().callback(|_| Msg::Toggle)}
                     >
-                        { &ctx.props().label }
+                        { crate::gui::i18n::tr(&ctx.props().label) }
                     </button>
                 </div>
                 { for content }

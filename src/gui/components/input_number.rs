@@ -108,11 +108,11 @@ impl Component for InputNumber {
         html! {
             <label class="flex items-center gap-1">
                 <input type="number" class="input w-[110px]" step="any"
-                    {placeholder}
+                    placeholder={crate::gui::i18n::tr(placeholder)}
                     {value}
                     onchange={ctx.link().callback(Msg::Change)}
                 />
-                { &ctx.props().label }
+                { crate::gui::i18n::tr(&ctx.props().label) }
                 { for helper }
             </label>
         }

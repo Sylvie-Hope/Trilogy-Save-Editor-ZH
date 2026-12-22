@@ -19,7 +19,7 @@ fn main() {
     let mount_point = body.last_element_child().unwrap();
 
     document.get_element_by_id("title").unwrap().set_text_content(Some(&format!(
-        "Trilogy Save Editor - v{} by Karlitos",
+        "质量效应三部曲存档编辑器 - v{} 简体中文 | Karlitos",
         env!("CARGO_PKG_VERSION")
     )));
 

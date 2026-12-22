@@ -47,7 +47,7 @@ impl Component for Table {
         let opened = title.is_none() || self.opened;
 
         let title = title.as_ref().map(|title| {
-            let chevron = if opened { "table-chevron-down" } else { "table-chevron-right" };
+            let chevron = if opened { crate::gui::i18n::tr("table-chevron-down") } else { crate::gui::i18n::tr("table-chevron-right") };
             let helper = helper.as_ref().map(|&helper| {
                 html! {
                     <Helper text={helper} />
@@ -72,7 +72,7 @@ impl Component for Table {
                         ]}
                         onclick={ctx.link().callback(|_| Msg::Toggle)}
                     >
-                        { title }
+                        { crate::gui::i18n::tr(&title) }
                         { for helper }
                     </button>
                 </div>

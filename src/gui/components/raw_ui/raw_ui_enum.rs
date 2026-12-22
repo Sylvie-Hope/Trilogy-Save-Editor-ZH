@@ -35,7 +35,7 @@ where
     html! {
         <div class="flex items-center gap-1 cursor-default">
             <Select {options} {current_idx} {onselect} />
-            { &props.label }
+            { crate::gui::i18n::tr(&props.label) }
         </div>
     }
 }

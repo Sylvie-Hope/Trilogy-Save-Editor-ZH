@@ -120,7 +120,7 @@ impl Component for BonusTalents {
                             ]}
                             onclick={ctx.link().callback(move |_| Msg::ToggleBonusTalent(i))}
                         >
-                            {talent_label}
+                            { crate::gui::i18n::tr(talent_label) }
                         </button>
                     }
                 })

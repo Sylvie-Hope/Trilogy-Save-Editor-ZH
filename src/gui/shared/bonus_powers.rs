@@ -117,7 +117,7 @@ impl Component for BonusPowers {
                     ]}
                     onclick={ctx.link().callback(move |_| Msg::ToggleBonusPower(power_name.to_owned(), power_class_name.to_owned()))}
                 >
-                    {power_label}
+                    { crate::gui::i18n::tr(power_label) }
                 </button>
             }
         });

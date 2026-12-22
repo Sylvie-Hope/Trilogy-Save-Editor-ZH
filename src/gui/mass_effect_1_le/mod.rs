@@ -27,7 +27,7 @@ impl RawUi for RcRef<Me1LeSaveData> {
             .no_export()
             .as_ref()
             .map(|no_export_data| no_export_data.children())
-            .unwrap_or_else(|| vec![html! { "Export Save" }])
+            .unwrap_or_else(|| vec![html! { crate::gui::i18n::tr("Export Save") }])
             .into_iter();
 
         let children = self.children();
@@ -73,7 +73,7 @@ impl RawUi for RcRef<BaseObject> {
             <RawUiStruct label={label.to_owned()}>
                 <div class="flex-auto flex items-center gap-1">
                     <span class="w-2/3">{ &_class_name }</span>
-                    { "Class Name" }
+                    { crate::gui::i18n::tr("Class Name") }
                 </div>
                 { owner_name.view("Owner Name") }
                 { owner_class.view("Owner Class") }

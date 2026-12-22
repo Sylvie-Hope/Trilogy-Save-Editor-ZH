@@ -78,7 +78,7 @@ where
                             ]}
                             onclick={ctx.link().callback(|_| Msg::Remove)}
                         >
-                            {"remove"}
+                            { crate::gui::i18n::tr("remove") }
                         </a>
                     </div>
                     { content.view(&ctx.props().label) }
@@ -86,8 +86,8 @@ where
             },
             None => html! {
                 <div class="flex-auto flex items-center gap-1">
-                    <span class="w-2/3">{ "None" }</span>
-                    { &ctx.props().label }
+                    <span class="w-2/3">{ crate::gui::i18n::tr("None") }</span>
+                    { crate::gui::i18n::tr(&ctx.props().label) }
                 </div>
             },
         }

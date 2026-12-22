@@ -122,11 +122,11 @@ impl Component for AutoUpdate {
         match self.update_state {
             UpdateState::UpdateAvailable => html! {
                 <div class="flex-auto flex items-center gap-2 px-1">
-                    <div class="flex-auto text-right">{"A new update is available"}</div>
+                    <div class="flex-auto text-right">{ crate::gui::i18n::tr("A new update is available") }</div>
                     <button class="button"
                         onclick={ctx.link().callback(|_| Msg::InstallUpdate)}
                     >
-                        {"Download and install"}
+                        { crate::gui::i18n::tr("Download and install") }
                     </button>
                 </div>
             },

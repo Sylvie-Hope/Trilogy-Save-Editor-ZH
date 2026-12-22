@@ -137,7 +137,7 @@ where
     }
 
     fn view(&self, ctx: &Context<Self>) -> Html {
-        let chevron = if self.opened { "table-chevron-down" } else { "table-chevron-right" };
+        let chevron = if self.opened { crate::gui::i18n::tr("table-chevron-down") } else { crate::gui::i18n::tr("table-chevron-right") };
 
         let content = self
             .opened
@@ -168,7 +168,7 @@ where
                                     ]}
                                     onclick={ctx.link().callback(move |_| Msg::Remove(idx))}
                                 >
-                                    {"remove"}
+                                    { crate::gui::i18n::tr("remove") }
                                 </a>
                             </div>
                             <RawUiStruct {label} opened={self.new_item_idx == idx}>
@@ -203,7 +203,7 @@ where
                                     oninput={ctx.link().callback(move |callback| Msg::EditKey(idx, callback))}
                                 />
                             };
-                            let label = if !key.is_empty() { key } else { "<empty>" };
+                            let label = if !key.is_empty() { key } else { crate::gui::i18n::tr("<empty>") };
                             view(idx, label.to_owned(), input_k, value)
                         })
                         .collect::<Vec<_>>(),
@@ -222,7 +222,7 @@ where
                                 ]}
                                 onclick={ctx.link().callback(|_| Msg::Add)}
                             >
-                                {"add"}
+                                { crate::gui::i18n::tr("add") }
                             </button>
                         </Table>
                     </div>
@@ -244,7 +244,7 @@ where
                         ]}
                         onclick={ctx.link().callback(|_| Msg::Toggle)}
                     >
-                        { &ctx.props().label }
+                        { crate::gui::i18n::tr(&ctx.props().label) }
                     </button>
                 </div>
                 { for content }

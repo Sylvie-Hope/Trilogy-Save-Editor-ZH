@@ -83,7 +83,7 @@ pub fn me2_plot(props: &Props) -> Html {
                         <Tab title="Mass Effect 1" theme={Theme::MassEffect1}>
                             <div class="flex-auto flex flex-col gap-1">
                                 <div>
-                                    <p>{ "If you change these plots this will ONLY take effect after a new game +." }</p>
+                                    <p>{ crate::gui::i18n::tr("If you change these plots this will ONLY take effect after a new game +.") }</p>
                                     <hr class="border-t border-default-border" />
                                 </div>
                                 <Me1Plot
@@ -96,7 +96,7 @@ pub fn me2_plot(props: &Props) -> Html {
                 } else {
                     html_nested! {
                         <Tab title="Mass Effect 1" theme={Theme::MassEffect1}>
-                            <p>{ "You cannot edit ME1 plot if you have not imported a ME1 save." }</p>
+                            <p>{ crate::gui::i18n::tr("You cannot edit ME1 plot if you have not imported a ME1 save.") }</p>
                             <hr class="border-t border-default-border" />
                         </Tab>
                     }
@@ -149,7 +149,7 @@ pub fn me2_plot(props: &Props) -> Html {
     } else {
         html! {
             <>
-                <p>{ "Loading database..." }</p>
+                <p>{ crate::gui::i18n::tr("Loading database...") }</p>
                 <hr class="border-t border-default-border" />
             </>
         }

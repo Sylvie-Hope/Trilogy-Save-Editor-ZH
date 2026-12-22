@@ -1,0 +1,103 @@
+Opened	已打开
+Saved	已保存
+Imported	已导入
+Exported	已导出
+End Game Stage	通关阶段
+Reset player's talents	重置主角天赋
+Classic mode (1 - 60)	经典等级模式（1–60 级）
+Shock Trooper	突击兵
+Commando	突击队员
+Operative	特工
+Medic	医护兵
+Nemesis	复仇者
+Bastion	堡垒
+Soldier Non Combat	士兵（非战斗）
+Engineer Non Combat	工程师（非战斗）
+Adept Non Combat	异能者（非战斗）
+Infiltrator Non Combat	渗透者（非战斗）
+Sentinel Non Combat	哨兵（非战斗）
+Vanguard Non Combat	先锋（非战斗）
+If you change your gender, disable the head morph or import an appropriate one. Otherwise, Saren and his Geths will be the least of your worries...	更改性别后，请停用当前面部形态，或导入与新性别匹配的面部形态，否则角色外观可能异常。
+If you change your gender, disable the head morph or import an appropriate one. Otherwise, the Collectors will be the least of your worries...	更改性别后，请停用当前面部形态，或导入与新性别匹配的面部形态，否则角色外观可能异常。
+If you change your gender, disable the head morph or import an appropriate one. Otherwise, the Reapers will be the least of your worries...	更改性别后，请停用当前面部形态，或导入与新性别匹配的面部形态，否则角色外观可能异常。
+If you change this you can display whatever you want in the menus in place of your `Identity Code`.	修改此项只会改变游戏菜单中显示的“面容代码”文字。
+This will NOT change your face, you have to edit your head morph or import one to do so.	这不会改变角色长相。要改变长相，请编辑或导入面部形态。
+You can use as many bonus powers as you want and customize your build to your liking. The only restriction is the size of your screen !	可添加多个额外技能来自定义角色配置，数量只受技能界面显示空间限制。
+If you want to remove a bonus power you need to reset your talents `before` or you will lose some talent points.	移除额外技能前请先重置天赋，否则会损失已投入的技能点。
+Unlike Mass Effect 3, the game will never recalculate your points. At level 30 you have `51` points to spend.	与三代不同，二代不会重新计算技能点。30 级时总计可分配 51 点。
+You can use as many bonus powers as you want and customize your build to your liking.	可添加多个额外技能来自定义角色配置。
+The only restriction is that the game will only allow you to use around 5-6 offensive abilities for use in game, no matter how many abilities you add. So, don't add talent points in abilities you're not going to use.	但游戏中通常只能使用约 5–6 个攻击技能，因此不要给无法使用的技能投入技能点。
+If you change your class:	更改职业将产生以下影响：
+• Your talent points will be reset	• 技能点会重置
+• Your specialization will be set to `None`	• 专精会重置为“无”
+• Your bonus talents will be removed	• 额外天赋会移除
+• Your gear will be unequipped	• 当前装备会卸下
+• You will have to put them back manually after that	• 之后需要手动重新分配并装备
+• Untick `[The Fan] Intimidated him`	• 取消勾选“[狂热粉丝] 威吓他”
+• Tick `[The Fan] Met Conrad Verner` and `[The Fan] Charmed him`	• 勾选“[狂热粉丝] 已见过康拉德·维纳”和“[狂热粉丝] 以魅力说服他”
+• Only works if you didn't talk to Aethyta	• 仅在尚未与艾希塔交谈时有效
+Be careful when adding a new plot.	添加剧情变量时请注意：
+Because of the way the data is stored, adding a new plot will add as many plots as the plot id.	由于存储方式限制，添加高编号变量会同时补齐之前的所有变量。
+For example, if you have `10 000` plots, adding the plot `1 000 000` will add `990 000` plots !	例如，已有 10,000 个变量时添加编号 1,000,000，会额外创建 990,000 个变量。
+This can bloat your save and significantly reduce the performance of the filter.	这会增大存档体积，并显著降低筛选速度。
+Played Mass Effect 1	已游玩质量效应 1
+Game done	已通关
+Cosmetic Surgery unlocked	已解锁整容手术
+Cosmetic Surgery applied	已进行整容手术
+Changed difficulty (Failed Insanity playthrough)	曾更改难度（疯狂难度通关条件失效）
+Number of missions since last main story mission (Freedom's Progress, Horizon, etc.)	上次主线任务后完成的任务数（自由之路、地平线等）
+Mess Sgt. Rupert Gardner is dead	食堂军士鲁珀特·加德纳已死亡
+Kelly Chambers is dead	凯莉·钱伯斯已死亡
+Kenneth Donnelly is dead	肯尼斯·唐纳利已死亡
+Gabriella Daniels is dead	加布里埃拉·丹尼尔斯已死亡
+Dr. Karin Chakwas is dead	卡琳·查克瓦斯医生已死亡
+Crew survived when escorted	船员在护送途中存活
+Crew died when escorted	船员在护送途中死亡
+Number of missions after crew abducted (1-3 = half dead / 4 = all dead. Change this BEFORE Omega 4 Relay)	船员被绑架后完成的任务数（1–3 = 半数死亡，4 = 全部死亡；在通过欧米伽四号中继器之前修改）
+Number of missions after crew abducted (1-3 = half dead / 4 = all dead. Change this AFTER Omega 4 Relay)	船员被绑架后完成的任务数（1–3 = 半数死亡，4 = 全部死亡；在通过欧米伽四号中继器之后修改）
+Encouraged romance	鼓励发展恋情
+Discussed relationship on Hagalaz	在哈格拉兹讨论过彼此关系
+[Romanced] Kissed Liara	[恋爱] 已亲吻莉亚拉
+[Romanced] Date in the Normandy	[恋爱] 在诺曼底号上约会
+[Romanced] Considered in relationship with Liara	[恋爱] 认定与莉亚拉处于恋爱关系
+[Rejected] Be friend with Liara	[拒绝] 与莉亚拉保持朋友关系
+[Rejected] Friend date in the Normandy	[拒绝] 在诺曼底号以朋友身份见面
+Recalls Normandy tour (broken ?)	记得参观诺曼底号（可能无效）
+Had dinner	已共进晚餐
+Feeds the fishes	帮忙喂鱼
+Invited Kelly to cabin	已邀请凯莉到舰长室
+Danced for Shepard	为薛帕德跳过舞
+Kelly flirt count	与凯莉调情次数
+Kelly progress (0-1 = friend, 2 = flirty)	凯莉关系进度（0–1 = 朋友，2 = 暧昧）
+Listened to Mordin singing	已听莫丁唱歌
+Freedom's Progress	自由之路
+Sent Veetor'Nara to Cerberus	将维托·纳拉交给塞伯鲁斯
+Punched Khalisa Bint Sinan al-Jilani	拳打哈丽莎记者
+[The Council] Declined reinstatement as Spectre	[议会] 拒绝恢复幽灵身份
+[The Council] Accepted reinstatement as Spectre	[议会] 接受恢复幽灵身份
+Haestrom	海斯特罗姆
+[Dossier: Tali] Kal'Reegar dead	[档案：塔莉] 卡尔·里加已死亡
+[Blue Rose] Encouraged relationship	[蓝玫瑰] 鼓励恋情
+[Matriarch Aethyta] Met her	[族长艾希塔] 已与她见面
+[Matriarch Aethyta] Talked about Conrad	[族长艾希塔] 谈论过康拉德
+[Conrad Verner] Talked to him	[康拉德·维纳] 已与他交谈
+[Conrad Verner] Happy Conrad	[康拉德·维纳] 康拉德感到高兴
+[Conrad Verner] Sad Conrad	[康拉德·维纳] 康拉德感到伤心
+[Conrad Verner] Shot him in the foot	[康拉德·维纳] 射中了他的脚
+Reaper IFF	收割者敌我识别装置
+IFF acquired from Collector ship	已从收集者飞船取得敌我识别装置
+Legion activated	已激活军团
+Legion sent to Cerberus	已将军团交给塞伯鲁斯
+Collector Base	收集者基地
+[Factory] Chose no crew escort	[工厂] 未安排人员护送船员
+[Final] Collector Base destroyed	[结局] 摧毁收集者基地
+[Final] Collector Base saved	[结局] 保留收集者基地
+DLCs	DLC 扩展内容
+ME1 Import	已导入一代存档
+ME2 Import	已导入二代存档
+Performed Cosmetic Surgery in ME3	在三代进行了整容手术
+Paragon Points	楷模点数
+Renegade Points	叛逆点数
+Persuade Multiplier	说服倍率
+Extra Medigel	额外医疗胶
+[Flirt] Continuing ME1 romance	[调情] 延续一代恋情

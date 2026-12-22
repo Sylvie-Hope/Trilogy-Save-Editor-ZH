@@ -1,0 +1,17 @@
+{
+  "me1_plot_db.ron": {
+    "total_labels": 119,
+    "translated_labels": 119,
+    "untranslated_labels": 0
+  },
+  "me2_plot_db.ron": {
+    "total_labels": 675,
+    "translated_labels": 675,
+    "untranslated_labels": 0
+  },
+  "me3_plot_db.ron": {
+    "total_labels": 561,
+    "translated_labels": 561,
+    "untranslated_labels": 0
+  }
+}

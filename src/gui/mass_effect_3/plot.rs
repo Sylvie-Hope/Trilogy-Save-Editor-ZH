@@ -128,7 +128,7 @@ pub fn me3_plot(props: &Props) -> Html {
     } else {
         html! {
             <>
-                <p>{ "Loading database..." }</p>
+                <p>{ crate::gui::i18n::tr("Loading database...") }</p>
                 <hr class="border-t border-default-border" />
             </>
         }

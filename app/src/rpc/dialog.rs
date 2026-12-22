@@ -7,8 +7,8 @@ use super::command::DialogParams;
 
 pub fn open_save(window: &Window, last_dir: bool) -> Option<PathBuf> {
     let mut dialog = rfd::FileDialog::new()
-        .add_filter("Mass Effect Trilogy Save", &["pcsav", "xbsav", "ps4sav", "MassEffectSave"])
-        .add_filter("All Files", &["*"]);
+        .add_filter("质量效应三部曲存档", &["pcsav", "xbsav", "ps4sav", "MassEffectSave"])
+        .add_filter("所有文件", &["*"]);
 
     dialog = with_parent(dialog, window);
 
@@ -48,14 +48,14 @@ pub fn save_save(window: &Window, params: DialogParams) -> Option<PathBuf> {
 
 pub fn import_head_morph(window: &Window) -> Option<PathBuf> {
     let dialog = rfd::FileDialog::new()
-        .add_filter("Head Morph", &["ron", "me2headmorph", "me3headmorph"])
-        .add_filter("All Files", &["*"]);
+        .add_filter("面部形态", &["ron", "me2headmorph", "me3headmorph"])
+        .add_filter("所有文件", &["*"]);
 
     with_parent(dialog, window).pick_file()
 }
 
 pub fn export_head_morph(window: &Window) -> Option<PathBuf> {
-    let dialog = rfd::FileDialog::new().add_filter("Head Morph", &["ron"]);
+    let dialog = rfd::FileDialog::new().add_filter("面部形态", &["ron"]);
     with_parent(dialog, window).save_file()
 }
 

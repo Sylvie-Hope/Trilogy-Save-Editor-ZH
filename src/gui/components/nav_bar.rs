@@ -110,11 +110,11 @@ impl Component for NavBar {
         let loaded_buttons = self.save_handler.save_game.is_some().then(|| {
             html! { <>
                 <button class="button" onclick={ctx.link().callback(|_| Msg::SaveSave)}>
-                    {"Save"}
+                    { crate::gui::i18n::tr("Save") }
                 </button>
-                <span>{"-"}</span>
+                <span>{ crate::gui::i18n::tr("-") }</span>
                 <button class="button" onclick={ctx.link().callback(|_| Msg::ReloadSave)}>
-                    {"Reload"}
+                    { crate::gui::i18n::tr("Reload") }
                 </button>
             </> }
         });
@@ -123,7 +123,7 @@ impl Component for NavBar {
             <nav class="bg-menu-bar select-none flex">
                 <div class="flex items-center gap-2 px-1">
                     <button class="button" onclick={ctx.link().callback(|_| Msg::OpenSave)}>
-                        {"Open"}
+                        { crate::gui::i18n::tr("Open") }
                     </button>
                     { for loaded_buttons }
                     { self.view_about_menu(ctx) }
@@ -160,7 +160,7 @@ impl NavBar {
                     ]}
                     {onclick}
                 >
-                    {"About"}
+                    { crate::gui::i18n::tr("About") }
                 </a>
                 <div class={classes![
                     "absolute",
@@ -177,7 +177,7 @@ impl NavBar {
                 ]}>
                         <hr class="border-default-border" />
                         <span class="px-1 whitespace-nowrap">
-                            {"© 2021 Karlitos"}
+                            { crate::gui::i18n::tr("© 2021 Karlitos") }
                         </span>
                         <hr class="border-default-border" />
                         <a class={classes![
@@ -191,7 +191,7 @@ impl NavBar {
                             title={NEXUSMODS_LINK}
                             onclick={link.callback(|_| Msg::OpenLink(NEXUSMODS_LINK))}
                         >
-                            {"NexusMods"}
+                            { crate::gui::i18n::tr("NexusMods") }
                         </a>
                         <hr class="border-default-border" />
                         <a class={classes![
@@ -205,7 +205,7 @@ impl NavBar {
                             title={GITHUB_LINK}
                             onclick={link.callback(|_| Msg::OpenLink(GITHUB_LINK))}
                         >
-                            {"Github"}
+                            { crate::gui::i18n::tr("Github") }
                         </a>
                         <hr class="border-default-border" />
                         <a class={classes![
@@ -219,7 +219,7 @@ impl NavBar {
                             title={DONATION_LINK}
                             onclick={link.callback(|_| Msg::OpenLink(DONATION_LINK))}
                         >
-                            {"Donate"}
+                            { crate::gui::i18n::tr("Donate") }
                         </a>
                         <hr class="border-default-border" />
                         <div class="relative flex">
@@ -234,7 +234,7 @@ impl NavBar {
                                 ]}
                                 onmouseover={link.callback(|_| Msg::LicensesHover)}
                             >
-                                {"License"}
+                                { crate::gui::i18n::tr("License") }
                             </a>
                         </div>
                 </div>

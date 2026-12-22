@@ -103,7 +103,7 @@ impl Component for TabBar {
                     ]}
                     {onmousedown}
                 >
-                    { title }
+                    { crate::gui::i18n::tr(&title) }
                 </a>
             }
         });

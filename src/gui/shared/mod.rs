@@ -71,7 +71,7 @@ impl PartialEq for PlotType {
 impl RawUi for RcRef<PlotTable> {
     fn view(&self, _: &str) -> yew::Html {
         html! {
-            <Link tab="Raw Plot">{ "Raw Plot" }</Link>
+            <Link tab="Raw Plot">{ crate::gui::i18n::tr("Raw Plot") }</Link>
         }
     }
 }

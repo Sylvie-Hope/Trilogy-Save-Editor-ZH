@@ -76,11 +76,11 @@ impl Component for HeadMorph {
             html! {
                 <>
                     <button class="button" onclick={ctx.link().callback(|_| Msg::Export)}>
-                        {"Export"}
+                        { crate::gui::i18n::tr("Export") }
                     </button>
-                    <span>{"-"}</span>
+                    <span>{ crate::gui::i18n::tr("-") }</span>
                     <button class="button" onclick={ctx.link().callback(|_| Msg::RemoveHeadMorph)}>
-                        {"Remove head morph"}
+                        { crate::gui::i18n::tr("Remove head morph") }
                     </button>
                 </>
             }
@@ -96,7 +96,7 @@ impl Component for HeadMorph {
             <div class="flex-auto flex flex-col gap-1">
                 <div class="flex items-center gap-2">
                     <button class="button" onclick={ctx.link().callback(|_| Msg::Import)}>
-                        {"Import"}
+                        { crate::gui::i18n::tr("Import") }
                     </button>
                     { for export_remove }
                 </div>

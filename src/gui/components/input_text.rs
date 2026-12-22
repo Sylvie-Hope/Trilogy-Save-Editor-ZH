@@ -63,8 +63,8 @@ impl Component for InputText {
         let oninput = ctx.link().callback(Msg::Input);
         html! {
             <label class="flex-auto flex items-center gap-1">
-                <input type="text" class="input w-2/3" placeholder="<empty>" {value} {oninput} />
-                { &ctx.props().label }
+                <input type="text" class="input w-2/3" placeholder="<空>" {value} {oninput} />
+                { crate::gui::i18n::tr(&ctx.props().label) }
                 { for helper }
             </label>
         }

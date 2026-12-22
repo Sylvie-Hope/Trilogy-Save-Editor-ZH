@@ -37,7 +37,7 @@ impl Component for RawUiStruct {
 
     fn view(&self, ctx: &Context<Self>) -> Html {
         let Props { ref label, ref children, .. } = ctx.props();
-        let chevron = if self.opened { "table-chevron-down" } else { "table-chevron-right" };
+        let chevron = if self.opened { crate::gui::i18n::tr("table-chevron-down") } else { crate::gui::i18n::tr("table-chevron-right") };
 
         let content = self.opened.then(|| {
             html! {
@@ -65,7 +65,7 @@ impl Component for RawUiStruct {
                         ]}
                         onclick={ctx.link().callback(|_| Msg::Toggle)}
                     >
-                        { label }
+                        { crate::gui::i18n::tr(label) }
                     </button>
                 </div>
                 { for content }

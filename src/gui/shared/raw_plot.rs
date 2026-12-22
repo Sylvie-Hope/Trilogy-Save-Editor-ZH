@@ -280,10 +280,10 @@ impl Component for RawPlot {
             <div class="flex-auto flex flex-col gap-1">
                 <div class="flex gap-3 w-2/3">
                     <label class="flex-auto flex items-center gap-1">
-                        <input type="text" class="flex-auto input" placeholder="<empty>" value={ctx.props().filter().clone()}
+                        <input type="text" class="flex-auto input" placeholder="<空>" value={ctx.props().filter().clone()}
                             oninput={ctx.link().callback(Msg::Filter)}
                         />
-                        { "Filter" }
+                        { crate::gui::i18n::tr("Filter") }
                     </label>
                     <form class="flex gap-1"
                         onsubmit={ctx.link().callback(|e: FocusEvent| {
@@ -292,7 +292,7 @@ impl Component for RawPlot {
                         })}
                     >
                         <InputNumber label={String::default()} value={NumberType::Int(RcCell::clone(&ctx.props().add_id))} />
-                        <input type="submit" class="button" value="Add" />
+                        <input type="submit" class="button" value="添加" />
                         { add_helper }
                     </form>
                 </div>

@@ -43,7 +43,7 @@ impl Component for CheckBox {
         html! {
             <label class="flex items-center gap-1">
                 <input type="checkbox" class="checkbox" {checked} {onchange} />
-                { &ctx.props().label }
+                { crate::gui::i18n::tr(&ctx.props().label) }
             </label>
         }
     }

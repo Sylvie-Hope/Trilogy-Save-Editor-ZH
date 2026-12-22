@@ -7,7 +7,7 @@ module.exports = {
   ],
   theme: {
     fontFamily: {
-      default: [defaultTheme.fontFamily.mono],
+      default: ["Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", "sans-serif"],
     },
     colors: {
       white: "#FFFFFF",

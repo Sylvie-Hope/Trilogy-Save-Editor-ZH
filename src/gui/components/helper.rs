@@ -62,7 +62,7 @@ impl Component for Helper {
 
     fn view(&self, ctx: &Context<Self>) -> Html {
         let text = ctx.props().text.split_terminator('\n').map(|text| {
-            html! { <p>{ format_code(text) }</p> }
+            html! { <p>{ format_code(text.trim()) }</p> }
         });
         html! {
             <div class="relative">
@@ -70,7 +70,7 @@ impl Component for Helper {
                     onmouseover={ctx.link().callback(|_| Msg::Hover)}
                     onmouseout={ctx.link().callback(|_| Msg::Out)}
                 >
-                    { "(?)" }
+                    { crate::gui::i18n::tr("(?)") }
                 </div>
                 <div class={classes![
                         "flex",

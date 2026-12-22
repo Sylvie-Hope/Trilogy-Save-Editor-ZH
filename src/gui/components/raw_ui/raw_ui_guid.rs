@@ -57,8 +57,8 @@ impl Component for RawUiGuid {
         let onchange = ctx.link().callback(Msg::Change);
         html! {
             <label class="flex-auto flex items-center gap-1">
-                <input type="text" class="input w-1/3" placeholder="<empty>" {value} {onchange} />
-                { &ctx.props().label }
+                <input type="text" class="input w-1/3" placeholder="<空>" {value} {onchange} />
+                { crate::gui::i18n::tr(&ctx.props().label) }
             </label>
         }
     }

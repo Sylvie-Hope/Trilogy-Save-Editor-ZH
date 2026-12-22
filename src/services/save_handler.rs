@@ -240,29 +240,29 @@ impl SaveHandlerProvider {
     fn save_save(ctx: &Context<Self>, save_game: &Rc<SaveGame>) {
         let (path, filters) = match save_game.as_ref() {
             SaveGame::MassEffect1 { ref file_path, .. } => {
-                (file_path.clone(), vec![("Mass Effect 1 save", vec!["MassEffectSave"])])
+                (file_path.clone(), vec![("质量效应 1 存档", vec!["MassEffectSave"])])
             }
             SaveGame::MassEffect1Le { ref file_path, .. } => {
-                (file_path.clone(), vec![("Mass Effect 1 Legendary PC save", vec!["pcsav"])])
+                (file_path.clone(), vec![("质量效应 1 传奇版 PC 存档", vec!["pcsav"])])
             }
             SaveGame::MassEffect1LePs4 { ref file_path, .. } => {
-                (file_path.clone(), vec![("Mass Effect 1 Legendary PS4 save", vec!["ps4sav"])])
+                (file_path.clone(), vec![("质量效应 1 传奇版 PS4 存档", vec!["ps4sav"])])
             }
             SaveGame::MassEffect2 { ref file_path, .. } => (
                 file_path.clone(),
                 vec![
-                    ("Mass Effect 2 PC save", vec!["pcsav"]),
-                    ("Mass Effect 2 XBOX 360 save", vec!["xbsav"]),
+                    ("质量效应 2 PC 存档", vec!["pcsav"]),
+                    ("质量效应 2 Xbox 360 存档", vec!["xbsav"]),
                 ],
             ),
             SaveGame::MassEffect2Le { ref file_path, .. } => {
-                (file_path.clone(), vec![("Mass Effect 2 Legendary save", vec!["pcsav"])])
+                (file_path.clone(), vec![("质量效应 2 传奇版存档", vec!["pcsav"])])
             }
             SaveGame::MassEffect3 { ref file_path, .. } => (
                 file_path.clone(),
                 vec![
-                    ("Mass Effect 3 PC save", vec!["pcsav"]),
-                    ("Mass Effect 3 XBOX 360 save", vec!["xbsav"]),
+                    ("质量效应 3 PC 存档", vec!["pcsav"]),
+                    ("质量效应 3 Xbox 360 存档", vec!["xbsav"]),
                 ],
             ),
         };

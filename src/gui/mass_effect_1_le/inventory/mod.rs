@@ -105,7 +105,7 @@ impl Component for Me1LeInventory {
         } else {
             html! {
                 <>
-                    <p>{ "Loading database..." }</p>
+                    <p>{ crate::gui::i18n::tr("Loading database...") }</p>
                     <hr class="border-t border-default-border" />
                 </>
             }
@@ -162,7 +162,7 @@ impl Me1LeInventory {
         html! {
             <div class="flex flex-col gap-1">
                 <div>
-                    <p>{"Player"}</p>
+                    <p>{ crate::gui::i18n::tr("Player") }</p>
                     <hr class="border-t border-default-border" />
                 </div>
                 <Table title="Equipement">
@@ -197,7 +197,7 @@ impl Me1LeInventory {
             html! {
                 <div class="flex flex-col gap-1 mt-1">
                     <div>
-                        <p>{ name }</p>
+                        <p>{ crate::gui::i18n::tr(name) }</p>
                         <hr class="border-t border-default-border" />
                     </div>
                     <Table title="Equipement">
@@ -242,7 +242,7 @@ impl Me1LeInventory {
                             ]}
                             onclick={link.callback(move |_| Msg::RemoveItem(RcRef::clone(&item_list), idx))}
                         >
-                            {"remove"}
+                            { crate::gui::i18n::tr("remove") }
                         </a>
                     </div>
                     { item }
@@ -266,7 +266,7 @@ impl Me1LeInventory {
                     <button class="rounded-none hover:bg-theme-hover active:bg-theme-active bg-theme-bg px-1"
                         onclick={inventory_add}
                     >
-                        {"add"}
+                        { crate::gui::i18n::tr("add") }
                     </button>
                 </Table>
                 <Table title="Buy pack items">
@@ -274,7 +274,7 @@ impl Me1LeInventory {
                     <button class="rounded-none hover:bg-theme-hover active:bg-theme-active bg-theme-bg px-1"
                         onclick={buy_pack_add}
                     >
-                        {"add"}
+                        { crate::gui::i18n::tr("add") }
                     </button>
                 </Table>
             </>

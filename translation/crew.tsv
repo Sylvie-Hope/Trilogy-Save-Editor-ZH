@@ -1,0 +1,240 @@
+Ashley appearance (0 = Default, 1 = Alternate, 2 = N7 Collector, 3 = From Ashes)	阿什丽外观（0 = 默认，1 = 备用，2 = N7 典藏版，3 = 灰烬重生）
+Ashley is in squad	阿什丽当前在小队中
+Ashley is selectable	阿什丽可选入小队
+Ashley mission count	阿什丽参与任务次数
+EDI appearance (0 = Default, 1 = Alternate, 2 = N7 Collector, 3 = DLC Pack 1)	EDI外观（0 = 默认，1 = 备用，2 = N7 典藏版，3 = DLC 包 1）
+EDI in party	EDI已入队
+EDI is in squad	EDI当前在小队中
+EDI is selectable	EDI可选入小队
+EDI mission count	EDI参与任务次数
+Garrus appearance (0 = Default, 1 = Alternate, 2 = DLC)	盖拉斯外观（0 = 默认，1 = 备用，2 = DLC）
+Garrus appearance (0 = Default, 1 = Alternate, 2 = N7 Collector, 3 = DLC Pack 1)	盖拉斯外观（0 = 默认，1 = 备用，2 = N7 典藏版，3 = DLC 包 1）
+Garrus is dead	盖拉斯已死亡
+Garrus is in Squad	盖拉斯当前在小队中
+Garrus is in squad	盖拉斯当前在小队中
+Garrus is loyal	盖拉斯已忠诚
+Garrus is selectable	盖拉斯可选入小队
+Garrus is specialized	盖拉斯已专精
+Garrus mission count	盖拉斯参与任务次数
+Garrus progress (1-4 = friends, 5 = romance, 6 = cancelled romance)	与盖拉斯的关系进度（1–4 = 朋友，5 = 恋爱，6 = 已取消恋爱）
+Grunt appearance (0 = Default, 1 = Alternate, 2 = DLC)	古朗特外观（0 = 默认，1 = 备用，2 = DLC）
+Grunt in party	古朗特已入队
+Grunt is dead	古朗特已死亡
+Grunt is in Squad	古朗特当前在小队中
+Grunt is loyal	古朗特已忠诚
+Grunt is selectable	古朗特可选入小队
+Grunt is specialized	古朗特已专精
+Jack appearance (0 = Default, 1 = Alternate, 2 = DLC)	杰克外观（0 = 默认，1 = 备用，2 = DLC）
+Jack in party	杰克已入队
+Jack is dead	杰克已死亡
+Jack is in Squad	杰克当前在小队中
+Jack is loyal	杰克已忠诚
+Jack is selectable	杰克可选入小队
+Jack is specialized	杰克已专精
+Jack progress (1-4 = friends, 5 = romance, 6 = cancelled romance)	与杰克的关系进度（1–4 = 朋友，5 = 恋爱，6 = 已取消恋爱）
+Jacob appearance (0 = Default, 1 = Alternate)	雅各布外观（0 = 默认，1 = 备用）
+Jacob in party	雅各布已入队
+Jacob is dead	雅各布已死亡
+Jacob is in Squad	雅各布当前在小队中
+Jacob is loyal	雅各布已忠诚
+Jacob is selectable	雅各布可选入小队
+Jacob is specialized	雅各布已专精
+Jacob progress (1-4 = friends, 5 = romance, 6 = cancelled romance)	与雅各布的关系进度（1–4 = 朋友，5 = 恋爱，6 = 已取消恋爱）
+James appearance (0 = Default, 1 = Alternate, 2 = N7 Collector, 3 = From Ashes)	詹姆斯外观（0 = 默认，1 = 备用，2 = N7 典藏版，3 = 灰烬重生）
+James in party	詹姆斯已入队
+James is in squad	詹姆斯当前在小队中
+James is selectable	詹姆斯可选入小队
+James mission count	詹姆斯参与任务次数
+Javik	贾维克
+Javik appearance (0 = Default, 1 = Alternate)	贾维克外观（0 = 默认，1 = 备用）
+Javik in party	贾维克已入队
+Javik is in squad	贾维克当前在小队中
+Javik is selectable	贾维克可选入小队
+Javik mission count	贾维克参与任务次数
+Kaidan appearance (0 = Default, 1 = Alternate, 2 = N7 Collector, 3 = From Ashes)	凯登外观（0 = 默认，1 = 备用，2 = N7 典藏版，3 = 灰烬重生）
+Kaidan is in squad	凯登当前在小队中
+Kaidan is selectable	凯登可选入小队
+Kaidan mission count	凯登参与任务次数
+Kasumi appearance (0 = Default, 1 = Alternate)	霞外观（0 = 默认，1 = 备用）
+Kasumi in party	霞已入队
+Kasumi is dead	霞已死亡
+Kasumi is in Squad	霞当前在小队中
+Kasumi is loyal	霞已忠诚
+Kasumi is selectable	霞可选入小队
+Kasumi is specialized	霞已专精
+Legion appearance (0 = Default, 1 = Alternate)	军团外观（0 = 默认，1 = 备用）
+Legion in party	军团已入队
+Legion is dead	军团已死亡
+Legion is in Squad	军团当前在小队中
+Legion is loyal	军团已忠诚
+Legion is selectable	军团可选入小队
+Legion is specialized	军团已专精
+Liara appearance (0 = Default, 1 = Alternate, 2 = N7 Collector, 3 = From Ashes, 4 = DLC Pack 1)	莉亚拉外观（0 = 默认，1 = 备用，2 = N7 典藏版，3 = 灰烬重生，4 = DLC 包 1）
+Liara in party	莉亚拉已入队
+Liara is in squad	莉亚拉当前在小队中
+Liara is selectable	莉亚拉可选入小队
+Liara mission count	莉亚拉参与任务次数
+Miranda appearance (0 = Default, 1 = Alternate, 2 = DLC)	米兰达外观（0 = 默认，1 = 备用，2 = DLC）
+Miranda in party	米兰达已入队
+Miranda is dead	米兰达已死亡
+Miranda is in Squad	米兰达当前在小队中
+Miranda is loyal	米兰达已忠诚
+Miranda is selectable	米兰达可选入小队
+Miranda is specialized	米兰达已专精
+Miranda progress (1-4 = friends, 5 = romance, 6 = cancelled romance)	与米兰达的关系进度（1–4 = 朋友，5 = 恋爱，6 = 已取消恋爱）
+Mordin appearance (0 = Default, 1 = Alternate)	莫丁外观（0 = 默认，1 = 备用）
+Mordin in party	莫丁已入队
+Mordin is dead	莫丁已死亡
+Mordin is in Squad	莫丁当前在小队中
+Mordin is loyal	莫丁已忠诚
+Mordin is selectable	莫丁可选入小队
+Mordin is specialized	莫丁已专精
+Romanced Ashley	曾与阿什丽恋爱
+Romanced Kaidan	曾与凯登恋爱
+Romanced Liara	曾与莉亚拉恋爱
+Samara appearance (0 = Default, 1 = Alternate)	萨玛拉外观（0 = 默认，1 = 备用）
+Samara in party	萨玛拉已入队
+Samara is dead	萨玛拉已死亡
+Samara is in Squad	萨玛拉当前在小队中
+Samara is loyal	萨玛拉已忠诚
+Samara is selectable	萨玛拉可选入小队
+Samara is specialized	萨玛拉已专精
+Samara progress (1-4 = friends, 5 = romance, 6 = cancelled romance)	与萨玛拉的关系进度（1–4 = 朋友，5 = 恋爱，6 = 已取消恋爱）
+Tali appearance (0 = Default, 1 = Alternate, 2 = DLC)	塔莉外观（0 = 默认，1 = 备用，2 = DLC）
+Tali appearance (0 = Default, 1 = Alternate, 2 = From Ashes)	塔莉外观（0 = 默认，1 = 备用，2 = 灰烬重生）
+Tali in party	塔莉已入队
+Tali is dead	塔莉已死亡
+Tali is in Squad	塔莉当前在小队中
+Tali is in squad	塔莉当前在小队中
+Tali is loyal	塔莉已忠诚
+Tali is selectable	塔莉可选入小队
+Tali is specialized	塔莉已专精
+Tali mission count	塔莉参与任务次数
+Tali progress (1-4 = friends, 5 = romance, 6 = cancelled romance)	与塔莉的关系进度（1–4 = 朋友，5 = 恋爱，6 = 已取消恋爱）
+Thane appearance (0 = Default, 1 = Alternate, 2 = DLC)	赛恩外观（0 = 默认，1 = 备用，2 = DLC）
+Thane in party	赛恩已入队
+Thane is dead	赛恩已死亡
+Thane is in Squad	赛恩当前在小队中
+Thane is loyal	赛恩已忠诚
+Thane is selectable	赛恩可选入小队
+Thane is specialized	赛恩已专精
+Thane progress (1-4 = friends, 5 = romance, 6 = cancelled romance)	与赛恩的关系进度（1–4 = 朋友，5 = 恋爱，6 = 已取消恋爱）
+Unlocked Garrus alternate appearance	已解锁盖拉斯的备用外观
+Unlocked Grunt alternate appearance	已解锁古朗特的备用外观
+Unlocked Jack alternate appearance	已解锁杰克的备用外观
+Unlocked Jacob alternate appearance	已解锁雅各布的备用外观
+Unlocked Kasumi alternate appearance	已解锁霞的备用外观
+Unlocked Legion alternate appearance	已解锁军团的备用外观
+Unlocked Miranda alternate appearance	已解锁米兰达的备用外观
+Unlocked Mordin alternate appearance	已解锁莫丁的备用外观
+Unlocked Samara alternate appearance	已解锁萨玛拉的备用外观
+Unlocked Tali alternate appearance	已解锁塔莉的备用外观
+Unlocked Thane alternate appearance	已解锁赛恩的备用外观
+Unlocked Zaeed alternate appearance	已解锁扎伊德的备用外观
+Zaeed appearance (0 = Default, 1 = Alternate)	扎伊德外观（0 = 默认，1 = 备用）
+Zaeed in party	扎伊德已入队
+Zaeed is dead	扎伊德已死亡
+Zaeed is in Squad	扎伊德当前在小队中
+Zaeed is loyal	扎伊德已忠诚
+Zaeed is selectable	扎伊德可选入小队
+Zaeed is specialized	扎伊德已专精
+[Factory] Garrus is crew escort	[工厂] 盖拉斯负责护送船员
+[Factory] Grunt is crew escort	[工厂] 古朗特负责护送船员
+[Factory] Jack is crew escort	[工厂] 杰克负责护送船员
+[Factory] Jacob is crew escort	[工厂] 雅各布负责护送船员
+[Factory] Kasumi is crew escort	[工厂] 霞负责护送船员
+[Factory] Legion is crew escort	[工厂] 军团负责护送船员
+[Factory] Miranda is crew escort	[工厂] 米兰达负责护送船员
+[Factory] Mordin is crew escort	[工厂] 莫丁负责护送船员
+[Factory] Morinth is crew escort	[工厂] 莫琳丝负责护送船员
+[Factory] Samara is crew escort	[工厂] 萨玛拉负责护送船员
+[Factory] Tali is crew escort	[工厂] 塔莉负责护送船员
+[Factory] Thane is crew escort	[工厂] 赛恩负责护送船员
+[Factory] Zaeed is crew escort	[工厂] 扎伊德负责护送船员
+[Flirt] Garrus	[调情] 盖拉斯
+[Flirt] Miranda	[调情] 米兰达
+[Flirt] Still romancing Garrus	[调情] 仍在与盖拉斯交往
+[Flirt] Tali	[调情] 塔莉
+[Friendship] Ashley friendship	[友情] 与阿什丽的友好度
+[Friendship] EDI friendship	[友情] 与EDI的友好度
+[Friendship] Garrus friendship	[友情] 与盖拉斯的友好度
+[Friendship] James friendship	[友情] 与詹姆斯的友好度
+[Friendship] Javik friendship	[友情] 与贾维克的友好度
+[Friendship] Kaidan friendship	[友情] 与凯登的友好度
+[Friendship] Liara friendship	[友情] 与莉亚拉的友好度
+[Friendship] Tali friendship	[友情] 与塔莉的友好度
+[Infiltration] Garrus hacked the vents	[潜入] 盖拉斯负责破解通风管道
+[Infiltration] Garrus is 2nd squad leader (Best)	[潜入] 盖拉斯担任第二小队队长（最佳人选）
+[Infiltration] Grunt is 2nd squad leader	[潜入] 古朗特担任第二小队队长
+[Infiltration] Jack is 2nd squad leader	[潜入] 杰克担任第二小队队长
+[Infiltration] Jacob hacked the vents	[潜入] 雅各布负责破解通风管道
+[Infiltration] Jacob is 2nd squad leader (Best)	[潜入] 雅各布担任第二小队队长（最佳人选）
+[Infiltration] Kasumi hacked the vents (Best)	[潜入] 霞负责破解通风管道（最佳人选）
+[Infiltration] Kasumi is 2nd squad leader	[潜入] 霞担任第二小队队长
+[Infiltration] Legion hacked the vents (Best)	[潜入] 军团负责破解通风管道（最佳人选）
+[Infiltration] Legion is 2nd squad leader	[潜入] 军团担任第二小队队长
+[Infiltration] Miranda is 2nd squad leader (Best)	[潜入] 米兰达担任第二小队队长（最佳人选）
+[Infiltration] Mordin hacked the vents	[潜入] 莫丁负责破解通风管道
+[Infiltration] Mordin is 2nd squad leader	[潜入] 莫丁担任第二小队队长
+[Infiltration] Morinth is 2nd squad leader	[潜入] 莫琳丝担任第二小队队长
+[Infiltration] Samara is 2nd squad leader	[潜入] 萨玛拉担任第二小队队长
+[Infiltration] Tali hacked the vents (Best)	[潜入] 塔莉负责破解通风管道（最佳人选）
+[Infiltration] Tali is 2nd squad leader	[潜入] 塔莉担任第二小队队长
+[Infiltration] Thane hacked the vents	[潜入] 赛恩负责破解通风管道
+[Infiltration] Thane is 2nd squad leader	[潜入] 赛恩担任第二小队队长
+[Infiltration] Zaeed is 2nd squad leader	[潜入] 扎伊德担任第二小队队长
+[Rejected] Ashley	[拒绝] 已拒绝阿什丽
+[Rejected] Garrus	[拒绝] 已拒绝盖拉斯
+[Rejected] Jack	[拒绝] 已拒绝杰克
+[Rejected] Jacob	[拒绝] 已拒绝雅各布
+[Rejected] Kaidan	[拒绝] 已拒绝凯登
+[Rejected] Liara	[拒绝] 已拒绝莉亚拉
+[Rejected] Miranda	[拒绝] 已拒绝米兰达
+[Rejected] Tali	[拒绝] 已拒绝塔莉
+[Rejected] Thane	[拒绝] 已拒绝赛恩
+[Romance] Ashley progress	[恋爱] 与阿什丽的恋爱进度
+[Romance] Garrus progress	[恋爱] 与盖拉斯的恋爱进度
+[Romance] Kaidan progress	[恋爱] 与凯登的恋爱进度
+[Romance] Liara progress	[恋爱] 与莉亚拉的恋爱进度
+[Romance] Tali progress	[恋爱] 与塔莉的恋爱进度
+[Romanced] Ashley	[恋爱] 已与阿什丽确立关系
+[Romanced] Garrus	[恋爱] 已与盖拉斯确立关系
+[Romanced] Had sex with Garrus	[恋爱] 已与盖拉斯发生关系
+[Romanced] Had sex with Jack	[恋爱] 已与杰克发生关系
+[Romanced] Had sex with Jacob	[恋爱] 已与雅各布发生关系
+[Romanced] Had sex with Liara	[恋爱] 已与莉亚拉发生关系
+[Romanced] Had sex with Miranda	[恋爱] 已与米兰达发生关系
+[Romanced] Had sex with Tali	[恋爱] 已与塔莉发生关系
+[Romanced] Had sex with Thane	[恋爱] 已与赛恩发生关系
+[Romanced] Jack	[恋爱] 已与杰克确立关系
+[Romanced] Kaidan	[恋爱] 已与凯登确立关系
+[Romanced] Kelly	[恋爱] 已与凯莉确立关系
+[Romanced] Liara	[恋爱] 已与莉亚拉确立关系
+[Romanced] Miranda	[恋爱] 已与米兰达确立关系
+[Romanced] No sex with Garrus	[恋爱] 未与盖拉斯发生关系
+[Romanced] No sex with Jack	[恋爱] 未与杰克发生关系
+[Romanced] No sex with Jacob	[恋爱] 未与雅各布发生关系
+[Romanced] No sex with Miranda	[恋爱] 未与米兰达发生关系
+[Romanced] No sex with Tali	[恋爱] 未与塔莉发生关系
+[Romanced] No sex with Thane	[恋爱] 未与赛恩发生关系
+[Romanced] Tali	[恋爱] 已与塔莉确立关系
+[Romanced] Thane	[恋爱] 已与赛恩确立关系
+[The Long Walk] Garrus is 2nd squad leader (Best)	[漫漫长路] 盖拉斯担任第二小队队长（最佳人选）
+[The Long Walk] Grunt is 2nd squad leader	[漫漫长路] 古朗特担任第二小队队长
+[The Long Walk] Jack is 2nd squad leader	[漫漫长路] 杰克担任第二小队队长
+[The Long Walk] Jack is biotic escort (Best)	[漫漫长路] 杰克负责异能屏障（最佳人选）
+[The Long Walk] Jacob is 2nd squad leader (Best)	[漫漫长路] 雅各布担任第二小队队长（最佳人选）
+[The Long Walk] Jacob is biotic escort	[漫漫长路] 雅各布负责异能屏障
+[The Long Walk] Kasumi is 2nd squad leader	[漫漫长路] 霞担任第二小队队长
+[The Long Walk] Legion is 2nd squad leader	[漫漫长路] 军团担任第二小队队长
+[The Long Walk] Miranda is 2nd squad leader (Best)	[漫漫长路] 米兰达担任第二小队队长（最佳人选）
+[The Long Walk] Miranda is biotic escort	[漫漫长路] 米兰达负责异能屏障
+[The Long Walk] Mordin is 2nd squad leader	[漫漫长路] 莫丁担任第二小队队长
+[The Long Walk] Morinth is 2nd squad leader	[漫漫长路] 莫琳丝担任第二小队队长
+[The Long Walk] Morinth is biotic escort (Best)	[漫漫长路] 莫琳丝负责异能屏障（最佳人选）
+[The Long Walk] Samara is 2nd squad leader	[漫漫长路] 萨玛拉担任第二小队队长
+[The Long Walk] Samara is biotic escort (Best)	[漫漫长路] 萨玛拉负责异能屏障（最佳人选）
+[The Long Walk] Tali is 2nd squad leader	[漫漫长路] 塔莉担任第二小队队长
+[The Long Walk] Thane is 2nd squad leader	[漫漫长路] 赛恩担任第二小队队长
+[The Long Walk] Thane is biotic escort	[漫漫长路] 赛恩负责异能屏障
+[The Long Walk] Zaeed is 2nd squad leader	[漫漫长路] 扎伊德担任第二小队队长

@@ -116,7 +116,7 @@ impl Component for Property {
                             self.view_properties(ctx, label, properties)
                         } else {
                             // Null
-                            html! { "Null" }
+                            html! { crate::gui::i18n::tr("Null") }
                         }
                     }
                     ArrayType::Vector(vector) => vector.view(&idx.to_string()),

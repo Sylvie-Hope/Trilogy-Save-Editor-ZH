@@ -217,7 +217,7 @@ impl Me1General {
                         {current_idx}
                         onselect={ctx.link().callback(Msg::Difficulty)}
                     />
-                    { "Difficulty" }
+                    { crate::gui::i18n::tr("Difficulty") }
                 </div>
             }
         });

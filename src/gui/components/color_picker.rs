@@ -116,7 +116,7 @@ impl Component for ColorPicker {
                             onchange={ctx.link().callback(Msg::Change)}
                         />
                     </span>
-                    { &ctx.props().label }
+                    { crate::gui::i18n::tr(&ctx.props().label) }
                 </label>
             </div>
         }

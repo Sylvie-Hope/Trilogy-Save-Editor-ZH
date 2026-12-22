@@ -57,7 +57,7 @@ async fn main() -> Result<()> {
 
     let event_loop = EventLoop::<rpc::Event>::with_user_event();
     let window = WindowBuilder::new()
-        .with_title(format!("Trilogy Save Editor - v{} by Karlitos", env!("CARGO_PKG_VERSION")))
+        .with_title(format!("质量效应三部曲存档编辑器 - v{} 简体中文 | Karlitos", env!("CARGO_PKG_VERSION")))
         .with_window_icon(load_icon())
         .with_min_inner_size(LogicalSize::new(600, 300))
         .with_inner_size(LogicalSize::new(1000, 700))

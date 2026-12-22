@@ -110,14 +110,14 @@ impl Component for Select {
                         ]}
                         onclick={ctx.link().callback(move |_| Msg::Select(idx))}
                     >
-                        { option }
+                        { crate::gui::i18n::tr(option) }
                     </a>
                 }
             });
             html! { for options }
         });
 
-        let size = if ctx.props().sized { "w-[200px]" } else { "min-w-[60px]" };
+        let size = if ctx.props().sized { crate::gui::i18n::tr("w-[200px]") } else { crate::gui::i18n::tr("min-w-[60px]") };
 
         let onclick = if !self.opened {
             ctx.link().callback(|_| Msg::Open)
@@ -147,7 +147,7 @@ impl Component for Select {
                     ]}
                     {onclick}
                 >
-                    { ctx.props().options[self.current_idx] }
+                    { crate::gui::i18n::tr(ctx.props().options[self.current_idx]) }
                 </a>
                 <div
                     class={classes![

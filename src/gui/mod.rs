@@ -1,3 +1,4 @@
+pub mod i18n;
 mod app;
 pub mod components;
 mod mass_effect_1;
@@ -39,7 +40,7 @@ impl From<Theme> for yew::Classes {
 }
 
 pub fn format_code(text: impl AsRef<str>) -> Html {
-    let text = text.as_ref().split('`').enumerate().map(|(i, text)| {
+    let text = i18n::tr(text.as_ref()).split('`').enumerate().map(|(i, text)| {
         if i % 2 != 0 {
             html! { <span class="bg-default-border px-1 py-px rounded-sm">{ text }</span>}
         } else {

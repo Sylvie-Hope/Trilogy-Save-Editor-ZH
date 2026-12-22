@@ -7,7 +7,7 @@ use yew::prelude::*;
 
 use crate::{
     gui::{
-        components::{AutoUpdate, NavBar, Tab, TabBar, Table},
+        components::{NavBar, Tab, TabBar, Table},
         format_code,
         mass_effect_1::{Me1General, Me1Plot, Me1RawData, Me1RawPlot},
         mass_effect_1_le::{Me1LeGeneral, Me1LeInventory},
@@ -85,7 +85,7 @@ impl Component for App {
                     onerror={link.callback(Msg::Error)}
                 >
                     <NavBar>
-                        <AutoUpdate onerror={link.callback(Msg::Error)} />
+                        <span class="px-2 text-white/50">{"简体中文 · 社区汉化版"}</span>
                     </NavBar>
                     <DatabaseProvider onerror={link.callback(Msg::Error)}>
                         <SaveContent/>
@@ -115,7 +115,7 @@ impl App {
                 "pb-1.5",
                 "z-50"
             ]}>
-                { notification }
+                { crate::gui::i18n::tr(notification) }
                 <div class="relative h-0.5 bg-theme-bg">
                     <div class="absolute notification-animation w-full h-0.5 bg-white"></div>
                 </div>
@@ -139,7 +139,7 @@ impl App {
         html! {
             <div class="absolute w-screen h-[calc(100vh-28px)] grid place-content-center bg-white/30 z-50">
                 <div class="border border-default-border bg-default-bg max-w-xl">
-                    <div class="px-1 bg-theme-tab select-none">{"Error"}</div>
+                    <div class="px-1 bg-theme-tab select-none">{ crate::gui::i18n::tr("Error") }</div>
                     <div class="p-1 pt-0.5">
                         { format_code(error.to_string()) }
                         { for chain }
@@ -147,7 +147,7 @@ impl App {
                         <button class="button w-12"
                             onclick={ctx.link().callback(|_| Msg::DismissError)}
                         >
-                            {"OK"}
+                            { crate::gui::i18n::tr("OK") }
                         </button>
                     </div>
                 </div>
@@ -344,7 +344,7 @@ fn mass_effect_3(save_game: RcRef<Me3SaveGame>) -> Html {
 
 fn changelog() -> Html {
     let changelog = {
-        let file = include_str!("../../CHANGELOG.md");
+        let file = include_str!("../../CHANGELOG-zh.md");
         let mut changelog = Vec::new();
         let mut changes = Vec::new();
         let mut version = "";
@@ -375,7 +375,7 @@ fn changelog() -> Html {
     html! {
         <section class="flex-auto flex flex-col gap-1 p-1">
             <div>
-                <p>{ "Changelog" }</p>
+                <p>{ crate::gui::i18n::tr("Changelog") }</p>
                 <hr class="border-t border-default-border" />
             </div>
             <div class="flex-auto flex flex-col gap-1 h-0 overflow-y-auto">

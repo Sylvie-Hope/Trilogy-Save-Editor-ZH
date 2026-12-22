@@ -131,7 +131,7 @@ impl Component for ItemSelect {
                             .item_db
                             .iter()
                             .filter_map(|(k, v)| {
-                                (v.to_lowercase().contains(&filter)).then(|| (*k, v.clone()))
+                                (v.to_lowercase().contains(&filter) || crate::gui::i18n::tr(v).to_lowercase().contains(&filter)).then(|| (*k, v.clone()))
                             })
                             .collect::<IndexMap<_, _>>();
                         self.filtered_list = Some(filtered_list.into());
@@ -228,7 +228,7 @@ impl Component for ItemSelect {
                         ]}
                         onclick={ctx.link().callback(move |_| Msg::Select(key))}
                     >
-                        { option }
+                        { crate::gui::i18n::tr(option) }
                     </a>
                 }
             });
@@ -267,7 +267,7 @@ impl Component for ItemSelect {
                         ]}
                         {onclick}
                     >
-                        { current_item_name }
+                        { crate::gui::i18n::tr(current_item_name) }
                     </a>
                     <div class={classes![
                             "absolute",
@@ -285,14 +285,14 @@ impl Component for ItemSelect {
                         ref={self.drop_down_ref.clone()}
                     >
                         <label class="flex items-center gap-1 p-px pr-1">
-                            <input type="text" class="flex-auto input" placeholder="<empty>"
+                            <input type="text" class="flex-auto input" placeholder="<空>"
                                 value={self.filter.clone()}
                                 oninput={ctx.link().callback(Msg::Filter)}
                                 onfocus={ctx.link().callback(|_| Msg::Focused)}
                                 onblur={ctx.link().callback(|_| Msg::Blurred)}
                                 ref={self.filter_ref.clone()}
                             />
-                            { "Filter" }
+                            { crate::gui::i18n::tr("Filter") }
                         </label>
                         <hr class="border-t border-default-border" />
                         <div class="p-px overflow-y-auto z-20"

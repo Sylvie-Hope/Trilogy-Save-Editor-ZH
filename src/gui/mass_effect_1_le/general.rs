@@ -430,7 +430,7 @@ impl Component for Me1LeGeneral {
             }
         } else {
             html! {
-                <p>{ "Loading database..." }</p>
+                <p>{ crate::gui::i18n::tr("Loading database...") }</p>
             }
         }
     }
@@ -449,7 +449,7 @@ impl Me1LeGeneral {
                         current_idx={player.is_female() as usize}
                         onselect={link.callback(Msg::Gender)}
                     />
-                    {"Gender"}
+                    { crate::gui::i18n::tr("Gender") }
                     <Helper text=
                         "If you change your gender, disable the head morph or import an appropriate one. \
                         Otherwise, Saren and his Geths will be the least of your worries..."
@@ -461,7 +461,7 @@ impl Me1LeGeneral {
                         current_idx={*player.origin() as usize}
                         onselect={link.callback(Msg::Origin)}
                     />
-                    {"Origin"}
+                    { crate::gui::i18n::tr("Origin") }
                 </div>
                 <div class="flex items-center gap-1 cursor-default">
                     <Select
@@ -469,7 +469,7 @@ impl Me1LeGeneral {
                         current_idx={*player.notoriety() as usize}
                         onselect={link.callback(Msg::Notoriety)}
                     />
-                    {"Notoriety"}
+                    { crate::gui::i18n::tr("Notoriety") }
                 </div>
                 <InputText label="Identity Code" value={RcRef::clone(&player.face_code)} helper=
                     "If you change this you can display whatever you want in the menus \
@@ -511,7 +511,7 @@ impl Me1LeGeneral {
                         current_idx={current_player_class}
                         onselect={ctx.link().callback(Msg::PlayerClass)}
                     />
-                    { "Class" }
+                    { crate::gui::i18n::tr("Class") }
                     <Helper text=
                         "If you change your class: \n\
                         • Your talent points will be reset\n\
@@ -527,7 +527,7 @@ impl Me1LeGeneral {
                         current_idx={current_spec_idx}
                         onselect={ctx.link().callback(Msg::PlayerSpecialization)}
                     />
-                    { "Specialization" }
+                    { crate::gui::i18n::tr("Specialization") }
                 </div>
                 <InputNumber
                     label="Level"
@@ -541,7 +541,7 @@ impl Me1LeGeneral {
                     onchange={ctx.link().callback(Msg::TalentPoints)}
                 />
                 <button class="button" onclick={ctx.link().callback(|_| Msg::ResetTalents(None))}>
-                    { "Reset player's talents" }
+                    { crate::gui::i18n::tr("Reset player's talents") }
                 </button>
             </Table>
         }
@@ -585,7 +585,7 @@ impl Me1LeGeneral {
                         current_idx={current_difficulty}
                         onselect={ctx.link().callback(Msg::Difficulty)}
                     />
-                    { "Difficulty" }
+                    { crate::gui::i18n::tr("Difficulty") }
                 </div>
             </Table>
         }
@@ -627,7 +627,7 @@ impl Me1LeGeneral {
                 (*character.borrow().tag() == tag).then(|| {
                     html! {
                         <button class="button" onclick={ctx.link().callback(move |_| Msg::ResetTalents(Some(tag)))}>
-                            { format!("Reset {}'s talents", name) }
+                            { format!("重置{}的天赋", crate::gui::i18n::tr(name)) }
                         </button>
                     }
                 })

@@ -256,7 +256,7 @@ impl Me2General {
                         current_idx={player.is_female() as usize}
                         onselect={link.callback(Msg::Gender)}
                     />
-                    {"Gender"}
+                    { crate::gui::i18n::tr("Gender") }
                     <Helper text=
                         "If you change your gender, disable the head morph or import an appropriate one. \
                         Otherwise, the Collectors will be the least of your worries..."
@@ -268,7 +268,7 @@ impl Me2General {
                         current_idx={*player.origin() as usize}
                         onselect={link.callback(Msg::Origin)}
                     />
-                    {"Origin"}
+                    { crate::gui::i18n::tr("Origin") }
                 </div>
                 <div class="flex items-center gap-1 cursor-default">
                     <Select
@@ -276,7 +276,7 @@ impl Me2General {
                         current_idx={*player.notoriety() as usize}
                         onselect={link.callback(Msg::Notoriety)}
                     />
-                    {"Notoriety"}
+                    { crate::gui::i18n::tr("Notoriety") }
                 </div>
                 <InputText label="Identity Code" value={RcRef::clone(&player.face_code)} helper=
                     "If you change this you can display whatever you want in the menus \
@@ -314,7 +314,7 @@ impl Me2General {
                         current_idx={class_idx}
                         onselect={ctx.link().callback(Msg::PlayerClass)}
                     />
-                    {"Class"}
+                    { crate::gui::i18n::tr("Class") }
                 </div>
                 { level.view("Level") }
                 { current_xp.view("Current XP") }
